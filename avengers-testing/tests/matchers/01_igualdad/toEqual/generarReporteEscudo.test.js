@@ -1,4 +1,4 @@
-const { generarReporteEscudo } = require('../../../src/matchers/toEqual/generarReporteEscudo');
+const { generarReporteEscudo } = require('../../../src/matchers/01_igualdad/toEqual/generarReporteEscudo');
 
 describe('Generacionde reporte de escudo', () => {
   test('Calculo el daño absorbido y el daño retante', () => {
